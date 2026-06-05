@@ -10,3 +10,7 @@ console.log(Footer)
 
 const cart = "cart added"
 console.log(cart)
+  function UPI(){
+    console.log("UPI Added")
+  }
+  UPI()
