@@ -7,3 +7,6 @@ console.log(Login)
 
 const Footer = "Footer Added"
 console.log(Footer)
+
+const cart = "cart added"
+console.log(cart)
