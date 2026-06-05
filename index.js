@@ -3,3 +3,7 @@ console.log(button)
 
 const Login = "Login Page Added"
 console.log(Login)
+
+
+const Footer = "Footer Added"
+console.log(Footer)
