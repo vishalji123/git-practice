@@ -14,3 +14,9 @@ console.log(cart)
     console.log("UPI Added")
   }
   UPI()
+
+
+    function CARD(){
+    console.log("CARD Added")
+  }
+ CARD()
